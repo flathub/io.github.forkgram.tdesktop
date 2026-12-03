@@ -487,6 +487,7 @@ modules:
       cxxflags: -fpch-preprocess
       env:
         CCACHE_SLOPPINESS: pch_defines,time_macros
+        CARGO_HOME: /run/build/tdesktop/cargo
     config-opts:
       - -DTDESKTOP_API_ID=14577864
       - -DTDESKTOP_API_HASH=54d3ae230fd8f985ce9adccf08fbd9d6
@@ -497,11 +498,14 @@ modules:
         url: https://github.com/forkgram/tdesktop.git
         commit: 05b009dd9a9b6bb465196c674451a4fe88b22e60
         tag: v7.5.0
+        x-cargo-lock:
+          - Telegram/ThirdParty/twidget/rust/Cargo.lock
         x-checker-data:
           type: json
           url: https://api.github.com/repos/forkgram/tdesktop/releases/latest
           tag-query: .tag_name
           timestamp-query: .published_at
           version-query: $tag | sub("^[vV]"; "")
+      - tdesktop.yml
     cleanup:
       - /share/icons/hicolor/512x512@2
