@@ -264,8 +264,8 @@ modules:
       - -DINPUT_openssl=linked
     sources:
       - type: archive
-        url: https://download.qt.io/archive/qt/6.11/6.11.2/single/qt-everywhere-src-6.11.2.tar.xz
-        sha256: 6dcfbca271d76a6502741a2c0dc6fc98ef7dd0b7b4cfd0abcebb285a86a26f33
+        url: https://download.qt.io/archive/qt/6.12/6.12.0/single/qt-everywhere-src-6.12.0.tar.xz
+        sha256: 98ff4f44bac6ec3e1e62ee2a4316ae0e3d15badb015d753cc0268a20db52f165
         x-checker-data:
           type: json
           parent-id: tdesktop-git-0
@@ -284,7 +284,7 @@ modules:
             "https://download.qt.io/archive/qt/\($v[0]).\($v[1])/\($version)/single/qt-everywhere-src-\($version).tar.xz"
       - type: git
         url: https://github.com/desktop-app/patches.git
-        commit: 23d349a3ff09dbc1fa8127ce39ba9223de0edf21
+        commit: cb0462cbe5e54f7db94d91a5986ecd32ce65943b
         dest: patches
         x-checker-data:
           type: json
@@ -317,7 +317,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/desktop-app/tg_owt.git
-        commit: 020feec5c040fdae2cf752c2c2be62ddde7c236d
+        commit: a9aea5d1b0bb02a9646941906d671186e9b8bace
         x-checker-data:
           type: json
           parent-id: tdesktop-git-0
@@ -431,7 +431,7 @@ modules:
             .commit.committer.date
       - type: git
         url: https://github.com/desktop-app/patches.git
-        commit: 23d349a3ff09dbc1fa8127ce39ba9223de0edf21
+        commit: cb0462cbe5e54f7db94d91a5986ecd32ce65943b
         dest: patches
         x-checker-data:
           type: json
@@ -471,8 +471,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/forkgram/tdesktop.git
-        commit: e232b63b57fa1d0166ec490103022be4e8a605dc
-        tag: v7.4.4
+        commit: 05b009dd9a9b6bb465196c674451a4fe88b22e60
+        tag: v7.5.0
         x-checker-data:
           type: json
           url: https://api.github.com/repos/forkgram/tdesktop/releases/latest
